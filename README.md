@@ -1,12 +1,18 @@
 # Battlevox | v0.6.1
 
-Battlevox is currently an opensource single player voxel FPS. It has squad AI, a destructible city and local progression. It runs in your browser with no accounts, tracking or game downloads after you open it.
+[English](README.md) | [中文](README-zh.md)
+
+Battlevox is currently an open-source single-player voxel FPS. It has squad AI, a destructible city and local progression. It runs in your browser with no accounts, tracking or game downloads after you open it.
 
 ![Battlevox gameplay](docs/battlevox.gif)
 
 ## Play
 
-Open [PLAY.html](PLAY.html) in a browser with WebGL 2 and hardware acceleration. Everything needed to play is in that file, including the textures and audio.
+Open [PLAY.html](PLAY.html) in a browser with WebGL 2 and hardware acceleration.
+
+**For the Chinese version, open [PLAY-zh.html](PLAY-zh.html).**
+
+Everything needed to play is in the corresponding HTML file, including the textures and audio.
 
 You can also serve the included web build with Node 20 or later:
 

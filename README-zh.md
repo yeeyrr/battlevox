@@ -12,6 +12,7 @@ Battlevox 是一款开源的单人像素风格（Voxel）第一人称射击游�
 
 - **英文版：** [PLAY.html](PLAY.html)
 - **中文版：** [PLAY-zh.html](PLAY-zh.html)
+- **支持CF的page部署：**只需将对应语言如PLAY-zh.html文件改名为index.html并打包为zip压缩包，通过page部署即可
 
 所有游戏运行所需的内容（包括纹理和音频）都包含在对应的 HTML 文件中。
 
